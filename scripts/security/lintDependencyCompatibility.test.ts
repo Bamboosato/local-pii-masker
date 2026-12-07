@@ -12,9 +12,9 @@ it("keeps the temporary minimatch override scoped to the reviewed parser version
   );
   const manifest = JSON.parse(readFileSync("package.json", "utf8"));
   expect(manifest.overrides).toEqual({
-    "@typescript-eslint/typescript-estree@8.63.0": { minimatch: "11.0.8" },
+    "@typescript-eslint/typescript-estree@8.63.0": { minimatch: "11.0.10" },
   });
-  expect(parserRequire("minimatch/package.json").version).toBe("11.0.8");
+  expect(parserRequire("minimatch/package.json").version).toBe("11.0.10");
   const { minimatch } = parserRequire("minimatch") as {
     minimatch: (path: string, pattern: string, options: { dot: boolean }) => boolean;
   };
